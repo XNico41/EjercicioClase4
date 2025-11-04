@@ -1,0 +1,14 @@
+C:\Users\Usuario\source\repos\Ejercicios4\Ejercicios4\obj\Debug\net8.0\Ejercicios4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\source\repos\Ejercicios4\Ejercicios4\obj\Debug\net8.0\Ejercicios4.AssemblyInfoInputs.cache
+C:\Users\Usuario\source\repos\Ejercicios4\Ejercicios4\obj\Debug\net8.0\Ejercicios4.AssemblyInfo.cs
+C:\Users\Usuario\source\repos\Ejercicios4\Ejercicios4\obj\Debug\net8.0\Ejercicios4.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\Ejercicios4\Ejercicios4\bin\Debug\net8.0\Ejercicios4.exe
+C:\Users\Usuario\source\repos\Ejercicios4\Ejercicios4\bin\Debug\net8.0\Ejercicios4.deps.json
+C:\Users\Usuario\source\repos\Ejercicios4\Ejercicios4\bin\Debug\net8.0\Ejercicios4.runtimeconfig.json
+C:\Users\Usuario\source\repos\Ejercicios4\Ejercicios4\bin\Debug\net8.0\Ejercicios4.dll
+C:\Users\Usuario\source\repos\Ejercicios4\Ejercicios4\bin\Debug\net8.0\Ejercicios4.pdb
+C:\Users\Usuario\source\repos\Ejercicios4\Ejercicios4\obj\Debug\net8.0\Ejercicios4.dll
+C:\Users\Usuario\source\repos\Ejercicios4\Ejercicios4\obj\Debug\net8.0\refint\Ejercicios4.dll
+C:\Users\Usuario\source\repos\Ejercicios4\Ejercicios4\obj\Debug\net8.0\Ejercicios4.pdb
+C:\Users\Usuario\source\repos\Ejercicios4\Ejercicios4\obj\Debug\net8.0\Ejercicios4.genruntimeconfig.cache
+C:\Users\Usuario\source\repos\Ejercicios4\Ejercicios4\obj\Debug\net8.0\ref\Ejercicios4.dll
